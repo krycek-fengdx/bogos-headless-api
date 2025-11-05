@@ -16,6 +16,9 @@ import {
 import {BOGOS} from '~/bogos';
 import { APP_ENV } from '~/bogos/types/bogos';
 
+import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/remix"
+
 export type LayoutProps = {
   cart: Promise<CartApiQueryFragment | null>;
   children?: React.ReactNode;
@@ -45,6 +48,9 @@ export function Layout({
           {(footer) => <Footer menu={footer.menu} />}
         </Await>
       </Suspense>
+
+      <Analytics />
+      <SpeedInsights />
     </>
   );
 }
