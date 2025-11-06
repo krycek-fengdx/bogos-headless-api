@@ -54,7 +54,7 @@ export default class BogosAPI {
         toFixed: others?.toFixed ?? 2,
         fgCodes: fg_codes ?? [],
         enableForAllCondition: others?.enableForAllCondition ?? false,
-        isHeadless: true,
+        // isHeadless: true,
       },
     };
   };
