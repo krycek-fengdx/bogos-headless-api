@@ -205,21 +205,6 @@ export const GiftIconImgs: FGObject = {
   'fg-icon-yellow.png': yellow,
 };
 
-export const TodayOfferImgsLink: FGObject = {
-  'widget-icon-1.png':
-    'https://d33a6lvgbd0fej.cloudfront.net/ZmctdGVzdC1pbnRlZ3JhdGUtYXBwcy5teXNob3BpZnkuY29t/custom-widget-icon-freegift_1697535121.png',
-  'widget-icon-2.png':
-    'https://d33a6lvgbd0fej.cloudfront.net/ZmctdGVzdC1pbnRlZ3JhdGUtYXBwcy5teXNob3BpZnkuY29t/custom-widget-icon-freegift_1697535245.png',
-  'widget-icon-3.png':
-    'https://d33a6lvgbd0fej.cloudfront.net/ZmctdGVzdC1pbnRlZ3JhdGUtYXBwcy5teXNob3BpZnkuY29t/custom-widget-icon-freegift_1697535270.png',
-  'widget-icon-4.png':
-    'https://d33a6lvgbd0fej.cloudfront.net/ZmctdGVzdC1pbnRlZ3JhdGUtYXBwcy5teXNob3BpZnkuY29t/custom-widget-icon-freegift_1697535307.png',
-  'widget-icon-5.png':
-    'https://d33a6lvgbd0fej.cloudfront.net/ZmctdGVzdC1pbnRlZ3JhdGUtYXBwcy5teXNob3BpZnkuY29t/custom-widget-icon-freegift_1697535343.png',
-  'widget-icon-6.png':
-    'https://d33a6lvgbd0fej.cloudfront.net/ZmctdGVzdC1pbnRlZ3JhdGUtYXBwcy5teXNob3BpZnkuY29t/custom-widget-icon-freegift_1697535382.png',
-};
-
 export const FREEGIFTS_STYLE = '';
 
 export const PREFIX_HANDLE_GIFT = 'sca_clone_freegift';
